@@ -4540,8 +4540,10 @@ int maximumSaleItems(vector<vector<int>>& items, int budget) {
         return (int)ans;
 }
 int main(){
-        vector<vector<int>> items = {{1, 6}, {2, 4}, {3, 5}};
-        int budget = 19;
+        // vector<vector<int>> items = {{1, 6}, {2, 4}, {3, 5}};
+        // int budget = 19;
+        vector<vector<int>> items = {{2, 8}, {1, 10}, {6, 6}, {4, 12}, {5, 20}, {5, 17}};
+        int budget = 35;
         cout<<maximumSaleItems(items,budget);
 
 return 0 ;
