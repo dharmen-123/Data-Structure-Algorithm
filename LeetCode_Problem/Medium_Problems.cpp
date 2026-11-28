@@ -4444,42 +4444,42 @@
 
         /* // Q.3946. Maximum Number of Items From Sale I  // */
 
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-int maximumSaleItems(vector<vector<int>>& items, int budget) {
-        int n = items.size();
-        vector<int> gain(n);
-        for(int i = 0; i < n; i++) {
-            gain[i] = 1;
-            for(int j = 0; j < n; j++) {
-                if(i != j &&
-                   items[j][0] % items[i][0] == 0) {
-                    gain[i]++;
-                }
-            }
-        }
-        vector<int> dp(budget + 1, 0);
-        for(int i = 0; i < n; i++) {
-            int cost = items[i][1];
-            vector<int> ndp = dp;
-            for(int b = cost; b <= budget; b++) {
-                ndp[b] = max(ndp[b],dp[b - cost] + gain[i]);
-            }
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// int maximumSaleItems(vector<vector<int>>& items, int budget) {
+//         int n = items.size();
+//         vector<int> gain(n);
+//         for(int i = 0; i < n; i++) {
+//             gain[i] = 1;
+//             for(int j = 0; j < n; j++) {
+//                 if(i != j &&
+//                    items[j][0] % items[i][0] == 0) {
+//                     gain[i]++;
+//                 }
+//             }
+//         }
+//         vector<int> dp(budget + 1, 0);
+//         for(int i = 0; i < n; i++) {
+//             int cost = items[i][1];
+//             vector<int> ndp = dp;
+//             for(int b = cost; b <= budget; b++) {
+//                 ndp[b] = max(ndp[b],dp[b - cost] + gain[i]);
+//             }
 
-            for(int b = cost; b <= budget; b++) {
-                ndp[b] = max(ndp[b],ndp[b - cost] + 1);
-            }
-            dp.swap(ndp);
-        }
-        return *max_element(dp.begin(), dp.end());
-}
-int main(){
-        // vector<vector<int>> items = {{6, 2}, {2, 6}, {3, 4}};
-        // int budget = 9;
-        vector<vector<int>> items = {{2, 4}, {3, 2}, {4, 1}, {6, 4}, {12, 4}};
-        int budget = 8;
-        cout<<maximumSaleItems(items,budget);
+//             for(int b = cost; b <= budget; b++) {
+//                 ndp[b] = max(ndp[b],ndp[b - cost] + 1);
+//             }
+//             dp.swap(ndp);
+//         }
+//         return *max_element(dp.begin(), dp.end());
+// }
+// int main(){
+//         // vector<vector<int>> items = {{6, 2}, {2, 6}, {3, 4}};
+//         // int budget = 9;
+//         vector<vector<int>> items = {{2, 4}, {3, 2}, {4, 1}, {6, 4}, {12, 4}};
+//         int budget = 8;
+//         cout<<maximumSaleItems(items,budget);
 
-return 0 ;
-}
+// return 0 ;
+// }
