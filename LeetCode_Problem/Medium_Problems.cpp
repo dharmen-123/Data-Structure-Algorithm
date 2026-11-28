@@ -4490,12 +4490,59 @@
 #include<bits/stdc++.h>
 using namespace std;
 int maximumSaleItems(vector<vector<int>>& items, int budget) {
-        
+         int n = items.size();
+        vector<int> freq(n + 1, 0);
+        int minPrice = INT_MAX;
+        for (auto& item : items) {
+            int factor = item[0];
+            int price = item[1];
+            freq[factor]++;
+            minPrice = min(minPrice, price);
+        }
+        vector<int> gain(n + 1, 0);
+        for (int i = 1; i <= n; i++) {
+            for (int j = i; j <= n; j += i) {
+                gain[i] += freq[j];
+            }
+            gain[i]--;
+        }
+        vector<pair<int, int>> v;
+        for (auto& item : items) {
+            int factor = item[0];
+            int price = item[1];
+            if (gain[factor] > 0) {
+                v.push_back({price, gain[factor]});
+            }
+        }
+        sort(v.begin(), v.end());
+        long long ans = budget / minPrice;
+        long long spent = 0;
+        long long boosted = 0;
+
+        for (auto& p : v) {
+            long long price = p.first;
+            long long count = p.second;
+
+            for (int i = 0; i < count; i++) {
+                if (spent + price > budget) {
+                    break;
+                }
+                spent += price;
+                boosted++;
+                long long remaining = budget - spent;
+                long long total = 2 * boosted + remaining / minPrice;
+                ans = max(ans, total);
+            }
+            if (spent + price > budget) {
+                break;
+            }
+        }
+        return (int)ans;
 }
 int main(){
         vector<vector<int>> items = {{1, 6}, {2, 4}, {3, 5}};
         int budget = 19;
         cout<<maximumSaleItems(items,budget);
-        
+
 return 0 ;
 }
