@@ -4494,16 +4494,15 @@ int maximumSaleItems(vector<vector<int>>& items, int budget) {
         vector<int> freq(n + 1, 0);
         int minPrice = INT_MAX;
         for (auto& item : items) {
-            int factor = item[0];
-            int price = item[1];
-            freq[factor]++;
-            minPrice = min(minPrice, price);
+            freq[item[0]]++;
+            minPrice = min(minPrice, item[1]);
         }
         vector<int> gain(n + 1, 0);
         for (int i = 1; i <= n; i++) {
             for (int j = i; j <= n; j += i) {
                 gain[i] += freq[j];
             }
+
             gain[i]--;
         }
         vector<pair<int, int>> v;
@@ -4518,22 +4517,19 @@ int maximumSaleItems(vector<vector<int>>& items, int budget) {
         long long ans = budget / minPrice;
         long long spent = 0;
         long long boosted = 0;
-
-        for (auto& p : v) {
-            long long price = p.first;
-            long long count = p.second;
-
-            for (int i = 0; i < count; i++) {
-                if (spent + price > budget) {
-                    break;
-                }
-                spent += price;
-                boosted++;
-                long long remaining = budget - spent;
-                long long total = 2 * boosted + remaining / minPrice;
-                ans = max(ans, total);
+        for (auto& [price, count] : v) {
+            if (price >= 2LL * minPrice) {
+                break;
             }
-            if (spent + price > budget) {
+            long long canBuy = (budget - spent) / price;
+            long long take = min((long long)count, canBuy);
+            spent += take * price;
+            boosted += take;
+            long long remaining = budget - spent;
+            long long total = 2LL * boosted + remaining / minPrice;
+
+            ans = max(ans, total);
+            if (take < count) {
                 break;
             }
         }
