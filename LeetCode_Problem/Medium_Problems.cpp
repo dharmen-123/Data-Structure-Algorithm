@@ -4483,3 +4483,19 @@
 
 // return 0 ;
 // }
+
+        /* // Q.3947. Maximum Number of Items From Sale II  //  */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+int maximumSaleItems(vector<vector<int>>& items, int budget) {
+        
+}
+int main(){
+        vector<vector<int>> items = {{1, 6}, {2, 4}, {3, 5}};
+        int budget = 19;
+        cout<<maximumSaleItems(items,budget);
+        
+return 0 ;
+}
