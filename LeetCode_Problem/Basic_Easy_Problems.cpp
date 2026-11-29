@@ -4662,7 +4662,7 @@ using namespace std;
 int minLength(string s) {
         stack<char>st;
         for(int i=0;i<s.size();i++){
-              if(!st.empty() && (s[i]-st.top()==1)){
+              if(!st.empty() && (s[i]-st.top()==1) && (s[i]=='B' || s[i]=='D')){
                   st.pop();
               }  
               else{
