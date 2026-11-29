@@ -4672,7 +4672,8 @@ int minLength(string s) {
         return st.size();
 }
 int main(){
-        string s = "ABFCACDB";
+        // string s = "ABFCACDB";
+        string s = "ACBBD";
         cout<<minLength(s);
 
 return 0 ;
