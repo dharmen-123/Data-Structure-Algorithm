@@ -4486,61 +4486,61 @@
 
         /* // Q.3947. Maximum Number of Items From Sale II  //  */
 
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-int maximumSaleItems(vector<vector<int>>& items, int budget) {
-         int n = items.size();
-        vector<int> freq(n + 1, 0);
-        int minPrice = INT_MAX;
-        for (auto& item : items) {
-            freq[item[0]]++;
-            minPrice = min(minPrice, item[1]);
-        }
-        vector<int> gain(n + 1, 0);
-        for (int i = 1; i <= n; i++) {
-            for (int j = i; j <= n; j += i) {
-                gain[i] += freq[j];
-            }
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// int maximumSaleItems(vector<vector<int>>& items, int budget) {
+//          int n = items.size();
+//         vector<int> freq(n + 1, 0);
+//         int minPrice = INT_MAX;
+//         for (auto& item : items) {
+//             freq[item[0]]++;
+//             minPrice = min(minPrice, item[1]);
+//         }
+//         vector<int> gain(n + 1, 0);
+//         for (int i = 1; i <= n; i++) {
+//             for (int j = i; j <= n; j += i) {
+//                 gain[i] += freq[j];
+//             }
 
-            gain[i]--;
-        }
-        vector<pair<int, int>> v;
-        for (auto& item : items) {
-            int factor = item[0];
-            int price = item[1];
-            if (gain[factor] > 0) {
-                v.push_back({price, gain[factor]});
-            }
-        }
-        sort(v.begin(), v.end());
-        long long ans = budget / minPrice;
-        long long spent = 0;
-        long long boosted = 0;
-        for (auto& [price, count] : v) {
-            if (price >= 2LL * minPrice) {
-                break;
-            }
-            long long canBuy = (budget - spent) / price;
-            long long take = min((long long)count, canBuy);
-            spent += take * price;
-            boosted += take;
-            long long remaining = budget - spent;
-            long long total = 2LL * boosted + remaining / minPrice;
+//             gain[i]--;
+//         }
+//         vector<pair<int, int>> v;
+//         for (auto& item : items) {
+//             int factor = item[0];
+//             int price = item[1];
+//             if (gain[factor] > 0) {
+//                 v.push_back({price, gain[factor]});
+//             }
+//         }
+//         sort(v.begin(), v.end());
+//         long long ans = budget / minPrice;
+//         long long spent = 0;
+//         long long boosted = 0;
+//         for (auto& [price, count] : v) {
+//             if (price >= 2LL * minPrice) {
+//                 break;
+//             }
+//             long long canBuy = (budget - spent) / price;
+//             long long take = min((long long)count, canBuy);
+//             spent += take * price;
+//             boosted += take;
+//             long long remaining = budget - spent;
+//             long long total = 2LL * boosted + remaining / minPrice;
 
-            ans = max(ans, total);
-            if (take < count) {
-                break;
-            }
-        }
-        return (int)ans;
-}
-int main(){
-        // vector<vector<int>> items = {{1, 6}, {2, 4}, {3, 5}};
-        // int budget = 19;
-        vector<vector<int>> items = {{2, 8}, {1, 10}, {6, 6}, {4, 12}, {5, 20}, {5, 17}};
-        int budget = 35;
-        cout<<maximumSaleItems(items,budget);
+//             ans = max(ans, total);
+//             if (take < count) {
+//                 break;
+//             }
+//         }
+//         return (int)ans;
+// }
+// int main(){
+//         // vector<vector<int>> items = {{1, 6}, {2, 4}, {3, 5}};
+//         // int budget = 19;
+//         vector<vector<int>> items = {{2, 8}, {1, 10}, {6, 6}, {4, 12}, {5, 20}, {5, 17}};
+//         int budget = 35;
+//         cout<<maximumSaleItems(items,budget);
 
-return 0 ;
-}
+// return 0 ;
+// }
