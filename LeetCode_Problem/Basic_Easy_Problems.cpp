@@ -4647,7 +4647,8 @@ string clearDigits(string s) {
         return s;
 }
 int main(){
-        string s = "abc";
+        // string s = "abc";
+        string s = "cb34";
         cout<<clearDigits(s);
 
 return 0 ;
