@@ -4622,3 +4622,33 @@
 
 // return 0 ;
 // }
+
+        /* // Q.3174. Clear Digits // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+string clearDigits(string s) {
+        stack<char>st;
+        for(int i=0;i<s.size();i++){
+              if(isdigit(s[i]) && !st.empty()){
+                   st.pop();     
+              }
+              else{
+                st.push(s[i]);
+              }  
+        }
+        s.clear();
+        while(!st.empty()){
+              s+=st.top();
+              st.pop();  
+        }
+        reverse(s.begin(),s.end());
+        return s;
+}
+int main(){
+        string s = "abc";
+        cout<<clearDigits(s);
+
+return 0 ;
+}
