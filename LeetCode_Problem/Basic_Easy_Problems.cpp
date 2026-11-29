@@ -4625,31 +4625,55 @@
 
         /* // Q.3174. Clear Digits // */
 
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// string clearDigits(string s) {
+//         stack<char>st;
+//         for(int i=0;i<s.size();i++){
+//               if(isdigit(s[i]) && !st.empty()){
+//                    st.pop();     
+//               }
+//               else{
+//                 st.push(s[i]);
+//               }  
+//         }
+//         s.clear();
+//         while(!st.empty()){
+//               s+=st.top();
+//               st.pop();  
+//         }
+//         reverse(s.begin(),s.end());
+//         return s;
+// }
+// int main(){
+//         // string s = "abc";
+//         string s = "cb34";
+//         cout<<clearDigits(s);
+
+// return 0 ;
+// }
+
+        /* // Q.2696. Minimum String Length After Removing Substrings  // */
+
 #include<iostream>
 #include<bits/stdc++.h>
 using namespace std;
-string clearDigits(string s) {
+int minLength(string s) {
         stack<char>st;
         for(int i=0;i<s.size();i++){
-              if(isdigit(s[i]) && !st.empty()){
-                   st.pop();     
-              }
+              if(!st.empty() && (s[i]-st.top()==1)){
+                  st.pop();
+              }  
               else{
                 st.push(s[i]);
-              }  
+              }
         }
-        s.clear();
-        while(!st.empty()){
-              s+=st.top();
-              st.pop();  
-        }
-        reverse(s.begin(),s.end());
-        return s;
+        return st.size();
 }
 int main(){
-        // string s = "abc";
-        string s = "cb34";
-        cout<<clearDigits(s);
+        string s = "ABFCACDB";
+        cout<<minLength(s);
 
 return 0 ;
 }
