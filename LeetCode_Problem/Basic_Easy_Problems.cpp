@@ -4656,25 +4656,25 @@
 
         /* // Q.2696. Minimum String Length After Removing Substrings  // */
 
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-int minLength(string s) {
-        stack<char>st;
-        for(int i=0;i<s.size();i++){
-              if(!st.empty() && (s[i]-st.top()==1) && (s[i]=='B' || s[i]=='D')){
-                  st.pop();
-              }  
-              else{
-                st.push(s[i]);
-              }
-        }
-        return st.size();
-}
-int main(){
-        // string s = "ABFCACDB";
-        string s = "ACBBD";
-        cout<<minLength(s);
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// int minLength(string s) {
+//         stack<char>st;
+//         for(int i=0;i<s.size();i++){
+//               if(!st.empty() && (s[i]-st.top()==1) && (s[i]=='B' || s[i]=='D')){
+//                   st.pop();
+//               }  
+//               else{
+//                 st.push(s[i]);
+//               }
+//         }
+//         return st.size();
+// }
+// int main(){
+//         // string s = "ABFCACDB";
+//         string s = "ACBBD";
+//         cout<<minLength(s);
 
-return 0 ;
-}
+// return 0 ;
+// }
