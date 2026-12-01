@@ -4551,7 +4551,24 @@
 #include<bits/stdc++.h>
 using namespace std;
 int nthUglyNumber(int n, int a, int b, int c) {
-        
+        auto lcm = [&](long long x, long long y) {
+            return x / __gcd(x, y) * y;
+         };
+    long long ab = lcm(a, b);
+    long long ac = lcm(a, c);
+    long long bc = lcm(b, c);
+    long long abc = lcm(ab, c);
+    long long low = 1;
+    long long high = 2e9;
+    while(low < high) {
+        long long mid = low + (high - low) / 2;
+        long long cnt = mid/a + mid/b + mid/c - mid/ab - mid/ac - mid/bc + mid/abc;
+        if(cnt >= n)
+            high = mid;
+        else
+            low = mid + 1;
+    }
+    return (int)low;
 }
 int main(){
         int n = 3;
