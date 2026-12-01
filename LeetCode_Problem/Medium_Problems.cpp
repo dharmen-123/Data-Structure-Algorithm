@@ -4544,3 +4544,21 @@
 
 // return 0 ;
 // }
+
+        /* // Q.1201. Ugly Number III  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+int nthUglyNumber(int n, int a, int b, int c) {
+        
+}
+int main(){
+        int n = 3;
+        int a = 2;
+        int b = 3;
+        int c = 5;
+        cout<<nthUglyNumber(n,a,b,c);
+
+return 0 ;
+}
