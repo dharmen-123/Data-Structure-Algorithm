@@ -4681,39 +4681,39 @@
 
         /* // Q.824. Goat Latin // */
 
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-string toGoatLatin(string sentence) {
-        unordered_set<char> vowels = {
-            'a','e','i','o','u',
-            'A','E','I','O','U'
-        };
-        stringstream ss(sentence);
-        string word;
-        string ans;
-        int idx = 1;
-        while(ss >> word) {
-            if(vowels.count(word[0])) {
-                word += "ma";
-            }
-            else {
-                word =
-                    word.substr(1)
-                    + word[0]
-                    + "ma";
-            }
-            word += string(idx, 'a');
-            if(!ans.empty())
-                ans += " ";
-            ans += word;
-            idx++;
-        }
-    return ans;
-}
-int main(){
-        string sentence = "I speak Goat Latin";
-        cout<<toGoatLatin(sentence);  
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// string toGoatLatin(string sentence) {
+//         unordered_set<char> vowels = {
+//             'a','e','i','o','u',
+//             'A','E','I','O','U'
+//         };
+//         stringstream ss(sentence);
+//         string word;
+//         string ans;
+//         int idx = 1;
+//         while(ss >> word) {
+//             if(vowels.count(word[0])) {
+//                 word += "ma";
+//             }
+//             else {
+//                 word =
+//                     word.substr(1)
+//                     + word[0]
+//                     + "ma";
+//             }
+//             word += string(idx, 'a');
+//             if(!ans.empty())
+//                 ans += " ";
+//             ans += word;
+//             idx++;
+//         }
+//     return ans;
+// }
+// int main(){
+//         string sentence = "I speak Goat Latin";
+//         cout<<toGoatLatin(sentence);  
 
-return 0 ;
-}
+// return 0 ;
+// }
