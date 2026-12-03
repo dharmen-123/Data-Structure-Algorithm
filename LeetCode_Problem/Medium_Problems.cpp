@@ -4580,3 +4580,17 @@
 // return 0 ;
 // }
 
+        /* // Q.503. Next Greater Element II  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+vector<int> nextGreaterElements(vector<int>& nums) {
+        
+}
+int main(){
+        vector<int> nums = {1, 2, 1};
+        vector<int>ans= nextGreaterElements(nums);
+
+return 0 ;
+}
