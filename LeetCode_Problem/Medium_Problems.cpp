@@ -4605,6 +4605,8 @@ vector<int> nextGreaterElements(vector<int>& nums) {
 int main(){
         vector<int> nums = {1, 2, 1};
         vector<int>ans= nextGreaterElements(nums);
-        
+        for(auto k:ans){
+                cout<<k<<" ";
+        }
 return 0 ;
 }
