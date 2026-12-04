@@ -4717,3 +4717,18 @@
 
 // return 0 ;
 // }
+
+        /* // Q.3884. First Matching Character From Both Ends  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+int firstMatchingIndex(string s) {
+    
+}
+int main(){
+        string s = "abcacbd";
+        cout<<firstMatchingIndex(s);
+
+return 0 ;
+}
