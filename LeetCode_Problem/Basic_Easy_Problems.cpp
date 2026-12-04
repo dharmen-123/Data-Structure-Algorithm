@@ -4724,7 +4724,15 @@
 #include<bits/stdc++.h>
 using namespace std;
 int firstMatchingIndex(string s) {
-    
+    int l=0,h=s.size()-1,count=0;
+        while(l<=h){
+            if(s[l]==s[h]){
+                return l;
+            }
+            l++;
+            h--;
+        }
+        return -1;
 }
 int main(){
         string s = "abcacbd";
