@@ -4617,11 +4617,28 @@
 #include<bits/stdc++.h>
 using namespace std;
 string resultingString(string s) {
-        
+      stack<char>st;
+      for(int i=0;i<s.size();i++){
+          if(!st.empty()){
+                if(abs(st.top()-s[i])==1 || (s[i]=='a' && st.top()=='z') ||
+                 (s[i]=='z' && st.top()=='a')){
+                        st.pop();
+                }        
+          } 
+          else{
+              st.push(s[i]);
+          }
+      }
+      s.clear();
+      while(!st.empty()){
+              s.insert(0,1,st.top());
+              st.pop();
+        }
+      return s;
 }
 int main(){
         string s = "abc";
         cout<<resultingString(s);
-        
+
 return 0 ;
 }
