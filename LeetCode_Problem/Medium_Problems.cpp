@@ -4610,3 +4610,18 @@
 //         }
 // return 0 ;
 // }
+
+        /* // Q.3561. Resulting String After Adjacent Removals  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+string resultingString(string s) {
+        
+}
+int main(){
+        string s = "abc";
+        cout<<resultingString(s);
+        
+return 0 ;
+}
