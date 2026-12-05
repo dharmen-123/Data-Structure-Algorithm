@@ -4619,11 +4619,9 @@ using namespace std;
 string resultingString(string s) {
       stack<char>st;
       for(int i=0;i<s.size();i++){
-          if(!st.empty()){
-                if(abs(st.top()-s[i])==1 || (s[i]=='a' && st.top()=='z') ||
-                 (s[i]=='z' && st.top()=='a')){
-                        st.pop();
-                }        
+          if(!st.empty() && (abs(st.top()-s[i])==1 || (s[i]=='a' && st.top()=='z') ||
+                 (s[i]=='z' && st.top()=='a'))){
+                        st.pop();       
           } 
           else{
               st.push(s[i]);
@@ -4637,7 +4635,8 @@ string resultingString(string s) {
       return s;
 }
 int main(){
-        string s = "abc";
+        // string s = "abc";
+        string s = "zadb";
         cout<<resultingString(s);
 
 return 0 ;
