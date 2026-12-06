@@ -4613,31 +4613,31 @@
 
         /* // Q.3561. Resulting String After Adjacent Removals  // */
 
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-string resultingString(string s) {
-      stack<char>st;
-      for(int i=0;i<s.size();i++){
-          if(!st.empty() && (abs(st.top()-s[i])==1 || (s[i]=='a' && st.top()=='z') ||
-                 (s[i]=='z' && st.top()=='a'))){
-                        st.pop();       
-          } 
-          else{
-              st.push(s[i]);
-          }
-      }
-      s.clear();
-      while(!st.empty()){
-              s.insert(0,1,st.top());
-              st.pop();
-        }
-      return s;
-}
-int main(){
-        // string s = "abc";
-        string s = "zadb";
-        cout<<resultingString(s);
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// string resultingString(string s) {
+//       stack<char>st;
+//       for(int i=0;i<s.size();i++){
+//           if(!st.empty() && (abs(st.top()-s[i])==1 || (s[i]=='a' && st.top()=='z') ||
+//                  (s[i]=='z' && st.top()=='a'))){
+//                         st.pop();       
+//           } 
+//           else{
+//               st.push(s[i]);
+//           }
+//       }
+//       s.clear();
+//       while(!st.empty()){
+//               s.insert(0,1,st.top());
+//               st.pop();
+//         }
+//       return s;
+// }
+// int main(){
+//         // string s = "abc";
+//         string s = "zadb";
+//         cout<<resultingString(s);
 
-return 0 ;
-}
+// return 0 ;
+// }
