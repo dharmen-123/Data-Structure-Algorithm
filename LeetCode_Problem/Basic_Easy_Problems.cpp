@@ -4720,23 +4720,44 @@
 
         /* // Q.3884. First Matching Character From Both Ends  // */
 
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// int firstMatchingIndex(string s) {
+//     int l=0,h=s.size()-1,count=0;
+//         while(l<=h){
+//             if(s[l]==s[h]){
+//                 return l;
+//             }
+//             l++;
+//             h--;
+//         }
+//         return -1;
+// }
+// int main(){
+//         string s = "abcacbd";
+//         cout<<firstMatchingIndex(s);
+
+// return 0 ;
+// }
+
+        /* // Q.832. Flipping an Image  // */
+
 #include<iostream>
 #include<bits/stdc++.h>
 using namespace std;
-int firstMatchingIndex(string s) {
-    int l=0,h=s.size()-1,count=0;
-        while(l<=h){
-            if(s[l]==s[h]){
-                return l;
-            }
-            l++;
-            h--;
-        }
-        return -1;
+vector<vector<int>> flipAndInvertImage(vector<vector<int>>& image) {
+        
 }
 int main(){
-        string s = "abcacbd";
-        cout<<firstMatchingIndex(s);
+        vector<vector<int>> image = {{1, 1, 0}, {1, 0, 1}, {0, 0, 0}};
+        vector<vector<int>>ans=flipAndInvertImage(image);
+        for(auto k:ans){
+            for(auto j:k){
+                cout<<j<<" ";
+            }
+            cout<<endl;    
+        }
 
 return 0 ;
 }
