@@ -4641,3 +4641,39 @@
 
 // return 0 ;
 // }
+
+        /* // Q.2086. Minimum Number of Food Buckets to Feed the Hamsters  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+int minimumBuckets(string hamsters) {
+        int n = hamsters.size();
+        int buckets = 0;
+        for(int i = 0; i < n; i++) {
+            if(hamsters[i] != 'H')
+                continue;
+
+            if(i > 0 && hamsters[i - 1] == 'B')
+                continue;
+
+            if(i + 1 < n && hamsters[i + 1] == '.') {
+                hamsters[i + 1] = 'B';
+                buckets++;
+            }
+            else if(i > 0 && hamsters[i - 1] == '.') {
+                hamsters[i - 1] = 'B';
+                buckets++;
+            }
+            else {
+                return -1;
+            }
+        }
+        return buckets;
+}
+int main(){
+        string hamsters = "H..H";
+        cout<<minimumBuckets(hamsters);
+
+return 0 ;
+}
