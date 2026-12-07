@@ -4743,41 +4743,41 @@
 
         /* // Q.832. Flipping an Image  // */
 
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-vector<vector<int>> flipAndInvertImage(vector<vector<int>>& image) {
-        int n=image.size();
-        for(int i=0;i<n;i++){
-             int s=0,e=n-1;
-             while(s<=e){
-                 swap(image[i][s],image[i][e]);       
-                s++;
-                e--;
-             } 
-        }
-        for(int j=0;j<n;j++){
-           for(int k=0;k<n;k++){
-                if(image[j][k]==0){
-                    image[j][k]=1;    
-                }
-                else{
-                    image[j][k]=0;    
-                }
-           }  
-        }
-      return image;
-}
-int main(){
-        // vector<vector<int>> image = {{1, 1, 0}, {1, 0, 1}, {0, 0, 0}};
-        vector<vector<int>> image = {{1, 1, 0, 0}, {1, 0, 0, 1}, {0, 1, 1, 1}, {1, 0, 1, 0}};
-        vector<vector<int>>ans=flipAndInvertImage(image);
-        for(auto k:ans){
-            for(auto j:k){
-                cout<<j<<" ";
-            }
-            cout<<endl;    
-        }
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// vector<vector<int>> flipAndInvertImage(vector<vector<int>>& image) {
+//         int n=image.size();
+//         for(int i=0;i<n;i++){
+//              int s=0,e=n-1;
+//              while(s<=e){
+//                  swap(image[i][s],image[i][e]);       
+//                 s++;
+//                 e--;
+//              } 
+//         }
+//         for(int j=0;j<n;j++){
+//            for(int k=0;k<n;k++){
+//                 if(image[j][k]==0){
+//                     image[j][k]=1;    
+//                 }
+//                 else{
+//                     image[j][k]=0;    
+//                 }
+//            }  
+//         }
+//       return image;
+// }
+// int main(){
+//         // vector<vector<int>> image = {{1, 1, 0}, {1, 0, 1}, {0, 0, 0}};
+//         vector<vector<int>> image = {{1, 1, 0, 0}, {1, 0, 0, 1}, {0, 1, 1, 1}, {1, 0, 1, 0}};
+//         vector<vector<int>>ans=flipAndInvertImage(image);
+//         for(auto k:ans){
+//             for(auto j:k){
+//                 cout<<j<<" ";
+//             }
+//             cout<<endl;    
+//         }
 
-return 0 ;
-}
+// return 0 ;
+// }
