@@ -4769,7 +4769,8 @@ vector<vector<int>> flipAndInvertImage(vector<vector<int>>& image) {
       return image;
 }
 int main(){
-        vector<vector<int>> image = {{1, 1, 0}, {1, 0, 1}, {0, 0, 0}};
+        // vector<vector<int>> image = {{1, 1, 0}, {1, 0, 1}, {0, 0, 0}};
+        vector<vector<int>> image = {{1, 1, 0, 0}, {1, 0, 0, 1}, {0, 1, 1, 1}, {1, 0, 1, 0}};
         vector<vector<int>>ans=flipAndInvertImage(image);
         for(auto k:ans){
             for(auto j:k){
