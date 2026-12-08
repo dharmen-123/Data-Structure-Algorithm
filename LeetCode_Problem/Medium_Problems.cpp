@@ -4677,3 +4677,19 @@
 
 // return 0 ;
 // }
+
+        /* // Q.2256. Minimum Average Difference  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+int minimumAverageDifference(vector<int>& nums) {
+        
+        
+}
+int main(){
+        vector<int> nums = {2, 5, 3, 9, 5, 3};
+        cout<<minimumAverageDifference(nums);
+
+return 0 ;
+}
