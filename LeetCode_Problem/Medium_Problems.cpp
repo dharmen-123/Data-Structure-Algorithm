@@ -4687,9 +4687,9 @@ int minimumAverageDifference(vector<int>& nums) {
        int n=nums.size();
        int ans=INT_MAX;
        int index=0;
-       vector<int>presum;
+       vector<long long>presum;
        presum.push_back(nums[0]);
-       vector<int>sufsum;
+       vector<long long>sufsum;
        sufsum.push_back(0);
        for(int i=1;i<n;i++){
          presum.push_back(presum[i-1]+nums[i]);
@@ -4703,7 +4703,7 @@ int minimumAverageDifference(vector<int>& nums) {
              res=abs((presum[i]/(i+1))-(sufsum[n-i-1]/(n-i-1)));
           else 
              res=presum[i]/(i+1);
-          if(res<=ans){
+          if(res<ans){
              ans=res;
              index=i;
           }       
