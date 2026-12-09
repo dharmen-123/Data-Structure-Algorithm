@@ -4781,3 +4781,19 @@
 
 // return 0 ;
 // }
+
+        /* // Q.728. Self Dividing Numbers // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+vector<int> selfDividingNumbers(int left, int right) {
+        
+}
+int main(){
+        int left = 1;
+        int right = 22;
+        vector<int>ans=selfDividingNumbers(left,right);
+        
+return 0 ;
+}
