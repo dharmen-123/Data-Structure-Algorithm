@@ -4808,8 +4808,8 @@ vector<int> selfDividingNumbers(int left, int right) {
         return ans;
 }
 int main(){
-        int left = 1;
-        int right = 22;
+        // int left = 1,right = 22;
+        int left = 47,right = 85;
         vector<int>ans=selfDividingNumbers(left,right);
         for(int k:ans) cout<<k<<" ";
 
