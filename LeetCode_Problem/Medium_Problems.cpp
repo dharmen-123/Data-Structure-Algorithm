@@ -4680,39 +4680,39 @@
 
         /* // Q.2256. Minimum Average Difference  // */
 
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-int minimumAverageDifference(vector<int>& nums) {
-       int n=nums.size();
-       int ans=INT_MAX;
-       int index=0;
-       vector<long long>presum;
-       presum.push_back(nums[0]);
-       vector<long long>sufsum;
-       sufsum.push_back(0);
-       for(int i=1;i<n;i++){
-         presum.push_back(presum[i-1]+nums[i]);
-       }
-       for(int i=n-1;i>0;i--){
-        sufsum.push_back(sufsum.back()+nums[i]);
-       }
-       int res;
-       for(int i=0;i<n;i++){
-          if(i!=n-1)
-             res=abs((presum[i]/(i+1))-(sufsum[n-i-1]/(n-i-1)));
-          else 
-             res=presum[i]/(i+1);
-          if(res<ans){
-             ans=res;
-             index=i;
-          }       
-       }
-       return index;
-}
-int main(){
-        vector<int> nums = {2, 5, 3, 9, 5, 3};
-        cout<<minimumAverageDifference(nums);
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// int minimumAverageDifference(vector<int>& nums) {
+//        int n=nums.size();
+//        int ans=INT_MAX;
+//        int index=0;
+//        vector<long long>presum;
+//        presum.push_back(nums[0]);
+//        vector<long long>sufsum;
+//        sufsum.push_back(0);
+//        for(int i=1;i<n;i++){
+//          presum.push_back(presum[i-1]+nums[i]);
+//        }
+//        for(int i=n-1;i>0;i--){
+//         sufsum.push_back(sufsum.back()+nums[i]);
+//        }
+//        int res;
+//        for(int i=0;i<n;i++){
+//           if(i!=n-1)
+//              res=abs((presum[i]/(i+1))-(sufsum[n-i-1]/(n-i-1)));
+//           else 
+//              res=presum[i]/(i+1);
+//           if(res<ans){
+//              ans=res;
+//              index=i;
+//           }       
+//        }
+//        return index;
+// }
+// int main(){
+//         vector<int> nums = {2, 5, 3, 9, 5, 3};
+//         cout<<minimumAverageDifference(nums);
 
-return 0 ;
-}
+// return 0 ;
+// }
