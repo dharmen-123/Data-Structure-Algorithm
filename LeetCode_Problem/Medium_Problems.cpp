@@ -4723,13 +4723,24 @@
 #include<bits/stdc++.h>
 using namespace std;
 vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
-        
+        int m=operations.size();
+        unordered_map<int,int>store;
+        for(int k:nums){
+              store[k]=k;  
+        }
+        for(int i=0;i<m;i++){
+              store[operations[i][0]]=operations[i][1];  
+        }
+        for(int j=0;j<nums.size();j++){
+              nums[j]=store[nums[j]];
+        }
+        return nums;
 }
 int main(){
         vector<int> nums = {1, 2, 4, 6};
         vector<vector<int>> operations = {{1, 3}, {4, 7}, {6, 1}};
         vector<int> ans=arrayChange(nums,operations);
         for(int k:ans) cout<<k<<" ";
-        
+
 return 0 ;
 }
