@@ -4716,3 +4716,20 @@
 
 // return 0 ;
 // }
+
+        /* // Q.2295. Replace Elements in an Array  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
+        
+}
+int main(){
+        vector<int> nums = {1, 2, 4, 6};
+        vector<vector<int>> operations = {{1, 3}, {4, 7}, {6, 1}};
+        vector<int> ans=arrayChange(nums,operations);
+        for(int k:ans) cout<<k<<" ";
+        
+return 0 ;
+}
