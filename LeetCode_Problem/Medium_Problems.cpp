@@ -4795,9 +4795,11 @@ bool canMakeSubsequence(string s, string t) {
         return false;
     }
 int main(){
-        string s = "cat";
-        string t = "chat";
+        // string s = "cat";
+        // string t = "chat";
+        string s = "plane";
+        string t = "apple";
         cout<<canMakeSubsequence(s,t);
-        
+
 return 0 ;
 }
