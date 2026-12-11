@@ -4723,22 +4723,25 @@
 #include<bits/stdc++.h>
 using namespace std;
 vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
-        int m=operations.size();
-        unordered_map<int,int>store;
-        for(int k:nums){
-              store[k]=k;  
+        unordered_map<int,int> pos;
+        for(int i = 0; i < nums.size(); i++) {
+            pos[nums[i]] = i;
         }
-        for(int i=0;i<m;i++){
-              store[operations[i][0]]=operations[i][1];  
-        }
-        for(int j=0;j<nums.size();j++){
-              nums[j]=store[nums[j]];
+        for(auto &op : operations) {
+            int oldVal = op[0];
+            int newVal = op[1];
+            int idx = pos[oldVal];
+            nums[idx] = newVal;
+            pos[newVal] = idx;
+            pos.erase(oldVal);
         }
         return nums;
 }
 int main(){
-        vector<int> nums = {1, 2, 4, 6};
-        vector<vector<int>> operations = {{1, 3}, {4, 7}, {6, 1}};
+        // vector<int> nums = {1, 2, 4, 6};
+        // vector<vector<int>> operations = {{1, 3}, {4, 7}, {6, 1}};
+        vector<int> nums = {1, 2};
+        vector<vector<int>> operations = {{1, 3}, {2, 1}, {3, 2}};
         vector<int> ans=arrayChange(nums,operations);
         for(int k:ans) cout<<k<<" ";
 
