@@ -4719,31 +4719,31 @@
 
         /* // Q.2295. Replace Elements in an Array  // */
 
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
-        unordered_map<int,int> pos;
-        for(int i = 0; i < nums.size(); i++) {
-            pos[nums[i]] = i;
-        }
-        for(auto &op : operations) {
-            int oldVal = op[0];
-            int newVal = op[1];
-            int idx = pos[oldVal];
-            nums[idx] = newVal;
-            pos[newVal] = idx;
-            pos.erase(oldVal);
-        }
-        return nums;
-}
-int main(){
-        // vector<int> nums = {1, 2, 4, 6};
-        // vector<vector<int>> operations = {{1, 3}, {4, 7}, {6, 1}};
-        vector<int> nums = {1, 2};
-        vector<vector<int>> operations = {{1, 3}, {2, 1}, {3, 2}};
-        vector<int> ans=arrayChange(nums,operations);
-        for(int k:ans) cout<<k<<" ";
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
+//         unordered_map<int,int> pos;
+//         for(int i = 0; i < nums.size(); i++) {
+//             pos[nums[i]] = i;
+//         }
+//         for(auto &op : operations) {
+//             int oldVal = op[0];
+//             int newVal = op[1];
+//             int idx = pos[oldVal];
+//             nums[idx] = newVal;
+//             pos[newVal] = idx;
+//             pos.erase(oldVal);
+//         }
+//         return nums;
+// }
+// int main(){
+//         // vector<int> nums = {1, 2, 4, 6};
+//         // vector<vector<int>> operations = {{1, 3}, {4, 7}, {6, 1}};
+//         vector<int> nums = {1, 2};
+//         vector<vector<int>> operations = {{1, 3}, {2, 1}, {3, 2}};
+//         vector<int> ans=arrayChange(nums,operations);
+//         for(int k:ans) cout<<k<<" ";
 
-return 0 ;
-}
+// return 0 ;
+// }
