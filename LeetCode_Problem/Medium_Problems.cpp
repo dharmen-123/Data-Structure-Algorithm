@@ -4750,56 +4750,56 @@
 
         /* // Q.3983. Subsequence After One Replacement  // */
 
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-bool canMakeSubsequence(string s, string t) {
-        int n = s.size();
-        int m = t.size();
-        if (n > m)
-            return false;
-        vector<int> pref(n, -1);
-        vector<int> suff(n, -1);
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// bool canMakeSubsequence(string s, string t) {
+//         int n = s.size();
+//         int m = t.size();
+//         if (n > m)
+//             return false;
+//         vector<int> pref(n, -1);
+//         vector<int> suff(n, -1);
 
-        int j = 0;
-        for (int i = 0; i < n; i++) {
-            while (j < m && t[j] != s[i])
-                j++;
+//         int j = 0;
+//         for (int i = 0; i < n; i++) {
+//             while (j < m && t[j] != s[i])
+//                 j++;
 
-            if (j == m)
-                break;
-            pref[i] = j++;
-        }
-        j = m - 1;
-        for (int i = n - 1; i >= 0; i--) {
-            while (j >= 0 && t[j] != s[i])
-                j--;
+//             if (j == m)
+//                 break;
+//             pref[i] = j++;
+//         }
+//         j = m - 1;
+//         for (int i = n - 1; i >= 0; i--) {
+//             while (j >= 0 && t[j] != s[i])
+//                 j--;
 
-            if (j < 0)
-                break;
-            suff[i] = j--;
-        }
-        if (pref[n - 1] != -1)
-            return true;
+//             if (j < 0)
+//                 break;
+//             suff[i] = j--;
+//         }
+//         if (pref[n - 1] != -1)
+//             return true;
 
-        for (int i = 0; i < n; i++) {
-            int left = (i == 0 ? -1 : pref[i - 1]);
-            int right = (i == n - 1 ? m : suff[i + 1]);
-            if (left != -1 || i == 0) {
-                if (right != -1 || i == n - 1) {
-                    if (left + 1 < right)
-                        return true;
-                }
-            }
-        }
-        return false;
-    }
-int main(){
-        // string s = "cat";
-        // string t = "chat";
-        string s = "plane";
-        string t = "apple";
-        cout<<canMakeSubsequence(s,t);
+//         for (int i = 0; i < n; i++) {
+//             int left = (i == 0 ? -1 : pref[i - 1]);
+//             int right = (i == n - 1 ? m : suff[i + 1]);
+//             if (left != -1 || i == 0) {
+//                 if (right != -1 || i == n - 1) {
+//                     if (left + 1 < right)
+//                         return true;
+//                 }
+//             }
+//         }
+//         return false;
+//     }
+// int main(){
+//         // string s = "cat";
+//         // string t = "chat";
+//         string s = "plane";
+//         string t = "apple";
+//         cout<<canMakeSubsequence(s,t);
 
-return 0 ;
-}
+// return 0 ;
+// }
