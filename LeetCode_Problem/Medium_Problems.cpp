@@ -4803,3 +4803,20 @@
 
 // return 0 ;
 // }
+
+        /* // Q.365. Water and Jug Problem  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+bool canMeasureWater(int x, int y, int target) {
+
+}
+int main(){
+        int x = 3;
+        int y = 5;
+        int target = 4;
+
+
+return 0 ;
+}
