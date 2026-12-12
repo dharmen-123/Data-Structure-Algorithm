@@ -4810,13 +4810,16 @@
 #include<bits/stdc++.h>
 using namespace std;
 bool canMeasureWater(int x, int y, int target) {
-
+         if (target > x + y) {
+            return false;
+        }
+        return target % __gcd(x, y) == 0; 
 }
 int main(){
         int x = 3;
         int y = 5;
         int target = 4;
-
+        cout<<canMeasureWater(x,y,target);
 
 return 0 ;
 }
