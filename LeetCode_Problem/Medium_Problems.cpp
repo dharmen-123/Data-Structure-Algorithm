@@ -4824,37 +4824,3 @@
 // return 0 ;
 // }
 
-        /* // Q.3732. Maximum Product of Three Elements After One Replacement  //  */
-
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-long long maxProduct(vector<int>& nums) {
-        long long mx1 = LLONG_MIN, mx2 = LLONG_MIN;
-        long long mn1 = LLONG_MAX, mn2 = LLONG_MAX;
-        for(int x : nums) {
-            if(x >= mx1) {
-                mx2 = mx1;
-                mx1 = x;
-            }
-            else if(x > mx2) {
-                mx2 = x;
-            }
-
-            if(x <= mn1) {
-                mn2 = mn1;
-                mn1 = x;
-            }
-            else if(x < mn2) {
-                mn2 = x;
-            }
-        }
-        long long bestPair = max(mx1 * mx2,mn1 * mn2);
-        return 100000LL * bestPair;
-}
-int main(){
-        vector<int> nums = {-5, 7, 0};
-        cout<<maxProduct(nums);
-
-return 0 ;
-}

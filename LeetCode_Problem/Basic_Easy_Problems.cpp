@@ -4784,34 +4784,34 @@
 
         /* // Q.728. Self Dividing Numbers // */
 
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-bool isSelfDividing(int num) {
-        int original = num;
-        while(num > 0) {
-            int digit = num % 10;
-            if(digit == 0)
-                return false;
-            if(original % digit != 0)
-                return false;
-            num /= 10;
-        }
-        return true;
-}
-vector<int> selfDividingNumbers(int left, int right) {
-         vector<int> ans;
-        for(int i = left; i <= right; i++) {
-            if(isSelfDividing(i))
-                ans.push_back(i);
-        }
-        return ans;
-}
-int main(){
-        // int left = 1,right = 22;
-        int left = 47,right = 85;
-        vector<int>ans=selfDividingNumbers(left,right);
-        for(int k:ans) cout<<k<<" ";
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// bool isSelfDividing(int num) {
+//         int original = num;
+//         while(num > 0) {
+//             int digit = num % 10;
+//             if(digit == 0)
+//                 return false;
+//             if(original % digit != 0)
+//                 return false;
+//             num /= 10;
+//         }
+//         return true;
+// }
+// vector<int> selfDividingNumbers(int left, int right) {
+//          vector<int> ans;
+//         for(int i = left; i <= right; i++) {
+//             if(isSelfDividing(i))
+//                 ans.push_back(i);
+//         }
+//         return ans;
+// }
+// int main(){
+//         // int left = 1,right = 22;
+//         int left = 47,right = 85;
+//         vector<int>ans=selfDividingNumbers(left,right);
+//         for(int k:ans) cout<<k<<" ";
 
-return 0 ;
-}
+// return 0 ;
+// }
