@@ -4818,19 +4818,19 @@
 
         /* // Q.1844. Replace All Digits with Characters  //  */
 
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-string replaceDigits(string s) {
-        for(int i=0;i<s.size();i++){
-            s[i+1]=s[i]+(s[i+1]-48);
-            i++;
-        }
-        return s;
-}
-int main(){
-        string s = "a1c1e1";
-        cout<<replaceDigits(s);
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// string replaceDigits(string s) {
+//         for(int i=0;i<s.size();i++){
+//             s[i+1]=s[i]+(s[i+1]-48);
+//             i++;
+//         }
+//         return s;
+// }
+// int main(){
+//         string s = "a1c1e1";
+//         cout<<replaceDigits(s);
         
-return 0 ;
-}
+// return 0 ;
+// }
