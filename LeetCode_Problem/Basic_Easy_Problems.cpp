@@ -4858,8 +4858,9 @@ bool isIsomorphic(string s, string t){
         return true; 
 }
 int main(){
-        string s = "egg";
-        string t = "add";
+       // string s = "egg";
+      //  string t = "add";
+        string s = "f11", t = "b23";
         cout<<isIsomorphic(s,t);
 
 return 0 ;
