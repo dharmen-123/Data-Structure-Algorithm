@@ -4868,23 +4868,22 @@
 
         /* // Q.771. Jewels and Stones  // */
 
-#include<bits/stdc++.h>
-using namespace std;
-int numJewelsInStones(string jewels, string stones) {
-        unordered_set<char>st(jewels.begin(), jewels.end());
-        int count = 0;
-        for (char ch : stones) {
-            if (st.count(ch)) {
-                count++;
-            }
-        }
-        return count;
-}
-int main(){
-        string jewels = "aA";
-        string stones = "aAAbbbb";
-        cout<<numJewelsInStones(jewels,stones);
-
-    return 0;
-}
+// #include<bits/stdc++.h>
+// using namespace std;
+// int numJewelsInStones(string jewels, string stones) {
+//         unordered_set<char>st(jewels.begin(), jewels.end());
+//         int count = 0;
+//         for (char ch : stones) {
+//             if (st.count(ch)) {
+//                 count++;
+//             }
+//         }
+//         return count;
+// }
+// int main(){
+//         string jewels = "aA";
+//         string stones = "aAAbbbb";
+//         cout<<numJewelsInStones(jewels,stones);
+//     return 0;
+// }
 
