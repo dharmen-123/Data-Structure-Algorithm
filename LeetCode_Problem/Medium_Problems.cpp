@@ -4851,3 +4851,21 @@
 
 // return 0 ;
 // }
+
+        /* // Q.17. Letter Combinations of a Phone Number  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+vector<string> letterCombinations(string digits) {
+        
+}
+int main(){
+        string digits = "23";
+        vector<string>ans=letterCombinations(digits);
+        for(auto k:ans){
+                cout<<k<<" ";
+        }
+
+return 0 ;
+}
