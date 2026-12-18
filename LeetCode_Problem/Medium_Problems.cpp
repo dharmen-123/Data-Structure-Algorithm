@@ -4879,7 +4879,8 @@ vector<string> letterCombinations(string digits) {
         return ans;
 }
 int main(){
-        string digits = "23";
+        // string digits = "23";
+        string digits = "2";
         vector<string>ans=letterCombinations(digits);
         for(auto k:ans){
                 cout<<k<<" ";
