@@ -4857,8 +4857,26 @@
 #include<iostream>
 #include<bits/stdc++.h>
 using namespace std;
+vector<string> ans;
+vector<string> mp = {
+        "", "", "abc", "def", "ghi",
+        "jkl", "mno", "pqrs", "tuv", "wxyz" };
+void solve(string &digits, int i, string curr) {
+        if(i == digits.size()) {
+            ans.push_back(curr);
+            return;
+        }
+        string letters = mp[digits[i] - '0'];
+        for(char ch : letters) {
+            solve(digits, i + 1, curr + ch);
+        }
+}
 vector<string> letterCombinations(string digits) {
-        
+        ans.clear();
+        if(digits.empty())
+            return {};
+        solve(digits, 0, "");
+        return ans;
 }
 int main(){
         string digits = "23";
