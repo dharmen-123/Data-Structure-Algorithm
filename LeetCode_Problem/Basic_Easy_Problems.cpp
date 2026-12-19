@@ -4905,7 +4905,8 @@ bool isPrefixString(string s, vector<string>& words) {
 }
 int main(){
         string s = "iloveleetcode";
-        vector<string> words = {"i", "love", "leetcode", "apples"};
+        // vector<string> words = {"i", "love", "leetcode", "apples"};
+        vector<string> words = {"apples", "i", "love", "leetcode"};
         cout<<isPrefixString(s,words);
 
 return 0 ;
