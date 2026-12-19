@@ -4893,12 +4893,20 @@
 #include<bits/stdc++.h>
 using namespace std;
 bool isPrefixString(string s, vector<string>& words) {
-        
+        string temp = "";
+        for(string word : words) {
+            temp += word;
+            if(temp == s)
+                return true;
+            if(temp.size() > s.size())
+                return false;
+        }
+        return false;  
 }
 int main(){
         string s = "iloveleetcode";
         vector<string> words = {"i", "love", "leetcode", "apples"};
         cout<<isPrefixString(s,words);
-        
+
 return 0 ;
 }
