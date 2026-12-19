@@ -4887,3 +4887,18 @@
 //     return 0;
 // }
 
+        /* // Q.1961. Check If String Is a Prefix of Array  //  */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+bool isPrefixString(string s, vector<string>& words) {
+        
+}
+int main(){
+        string s = "iloveleetcode";
+        vector<string> words = {"i", "love", "leetcode", "apples"};
+        cout<<isPrefixString(s,words);
+        
+return 0 ;
+}
