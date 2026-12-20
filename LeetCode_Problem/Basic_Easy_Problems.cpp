@@ -4929,9 +4929,12 @@ int calculateScore(string word, string chars, vector<int>& limits) {
         return score;
 }
 int main(){
-        string word = "aabbc";
+        // string word = "aabbc";
+        // string chars = "abc";
+        // vector<int> limits = {2, 1, 3};
+        string word = "aba";
         string chars = "abc";
-        vector<int> limits = {2, 1, 3};
+        vector<int> limits = {1, 2, 5};
         cout<<calculateScore(word,chars,limits);
 
 return 0 ;
