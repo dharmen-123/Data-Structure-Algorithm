@@ -4889,25 +4889,42 @@
 
         /* // Q.1961. Check If String Is a Prefix of Array  //  */
 
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// bool isPrefixString(string s, vector<string>& words) {
+//         string temp = "";
+//         for(string word : words) {
+//             temp += word;
+//             if(temp == s)
+//                 return true;
+//             if(temp.size() > s.size())
+//                 return false;
+//         }
+//         return false;  
+// }
+// int main(){
+//         string s = "iloveleetcode";
+//         // vector<string> words = {"i", "love", "leetcode", "apples"};
+//         vector<string> words = {"apples", "i", "love", "leetcode"};
+//         cout<<isPrefixString(s,words);
+
+// return 0 ;
+// }
+
+        /* // Q. 4148. Total Character Score // */
+
 #include<iostream>
 #include<bits/stdc++.h>
 using namespace std;
-bool isPrefixString(string s, vector<string>& words) {
-        string temp = "";
-        for(string word : words) {
-            temp += word;
-            if(temp == s)
-                return true;
-            if(temp.size() > s.size())
-                return false;
-        }
-        return false;  
+int calculateScore(string word, string chars, vector<int>& limits) {
+        
 }
 int main(){
-        string s = "iloveleetcode";
-        // vector<string> words = {"i", "love", "leetcode", "apples"};
-        vector<string> words = {"apples", "i", "love", "leetcode"};
-        cout<<isPrefixString(s,words);
-
+        string word = "aabbc";
+        string chars = "abc";
+        vector<int> limits = {2, 1, 3};
+        cout<<calculateScore(word,chars,limits);
+        
 return 0 ;
 }
