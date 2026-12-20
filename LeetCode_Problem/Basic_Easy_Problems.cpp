@@ -4914,28 +4914,28 @@
 
         /* // Q. 4148. Total Character Score // */
 
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-int calculateScore(string word, string chars, vector<int>& limits) {
-        unordered_map<char,int>freq;
-        for(char k:word){
-             freq[k]++;   
-        }
-        int score=0;
-        for(int i=0;i<chars.size();i++){
-             score+=min(freq[chars[i]],limits[i]);           
-        }
-        return score;
-}
-int main(){
-        // string word = "aabbc";
-        // string chars = "abc";
-        // vector<int> limits = {2, 1, 3};
-        string word = "aba";
-        string chars = "abc";
-        vector<int> limits = {1, 2, 5};
-        cout<<calculateScore(word,chars,limits);
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// int calculateScore(string word, string chars, vector<int>& limits) {
+//         unordered_map<char,int>freq;
+//         for(char k:word){
+//              freq[k]++;   
+//         }
+//         int score=0;
+//         for(int i=0;i<chars.size();i++){
+//              score+=min(freq[chars[i]],limits[i]);           
+//         }
+//         return score;
+// }
+// int main(){
+//         // string word = "aabbc";
+//         // string chars = "abc";
+//         // vector<int> limits = {2, 1, 3};
+//         string word = "leetcode";
+//         string chars = "etc";
+//         vector<int> limits = {2, 1, 2};
+//         cout<<calculateScore(word,chars,limits);
 
-return 0 ;
-}
+// return 0 ;
+// }
