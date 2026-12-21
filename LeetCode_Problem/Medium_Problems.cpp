@@ -4888,3 +4888,18 @@
 
 // return 0 ;
 // }
+
+        /* // Q.2104. Sum of Subarray Ranges  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+long long subArrayRanges(vector<int>& nums) {
+        
+}
+int main(){
+        vector<int> nums = {1, 2, 3};
+        cout<<subArrayRanges(nums);
+
+return 0 ;
+}
