@@ -4946,12 +4946,26 @@
 #include<bits/stdc++.h>
 using namespace std;
 int minDeletion(string s, int k) {
-        
+        unordered_map<char,int>freq;
+        for(char a:s){
+            freq[a]++;    
+        }
+        vector<int>counts;
+        for(auto i:freq){
+              counts.push_back(i.second);  
+        }
+        sort(counts.begin(),counts.end());
+        int d=(freq.size()-k);
+        int sum=0;
+        for(int i=0;i<d;i++){
+              sum+=counts[i];  
+        }
+        return sum;
 }
 int main(){
         string s = "abc";
         int k = 2;
         cout<<minDeletion(s,k);
-        
+
 return 0 ;
 }
