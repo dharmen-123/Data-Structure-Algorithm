@@ -4963,8 +4963,10 @@ int minDeletion(string s, int k) {
         return sum;
 }
 int main(){
-        string s = "abc";
-        int k = 2;
+        // string s = "abc";
+        // int k = 2;
+        string s = "yyyzz";
+        int k = 1;
         cout<<minDeletion(s,k);
 
 return 0 ;
