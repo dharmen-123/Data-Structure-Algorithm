@@ -4939,3 +4939,19 @@
 
 // return 0 ;
 // }
+
+        /* // Q.3545. Minimum Deletions for At Most K Distinct Characters  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+int minDeletion(string s, int k) {
+        
+}
+int main(){
+        string s = "abc";
+        int k = 2;
+        cout<<minDeletion(s,k);
+        
+return 0 ;
+}
