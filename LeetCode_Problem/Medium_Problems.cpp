@@ -4919,13 +4919,44 @@
 #include<iostream>
 #include<bits/stdc++.h>
 using namespace std;
-
+vector<string> ans;
+void solve(string &s, int index, int parts, string current) {
+        if(parts == 4) {
+            if(index == s.size()) {
+                ans.push_back(current);
+            }
+            return;
+        }
+        for(int len = 1; len <= 3; len++) {
+            if(index + len > s.size())
+                break;
+            string part = s.substr(index, len);
+            if(len > 1 && part[0] == '0')
+                continue;
+            int value = stoi(part);
+            if(value > 255)
+                continue;
+            string newCurrent;
+            if(parts == 0)
+                newCurrent = part;
+            else
+                newCurrent = current + "." + part;
+            solve(s, index + len, parts + 1, newCurrent);
+        }
+}
 vector<string> restoreIpAddresses(string s) {
-        
+        ans.clear();
+        if(s.size() < 4 || s.size() > 12)
+            return ans;
+        solve(s, 0, 0, "");
+        return ans;
 }
 int main(){
         string s = "25525511135";
         vector<string>res = restoreIpAddresses(s);
+        for(auto k:res){
+                cout<<k<<" ";
+        }
 
 return 0 ;
 }
