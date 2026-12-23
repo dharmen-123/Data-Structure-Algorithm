@@ -4930,6 +4930,7 @@ void solve(string &s, int index, int parts, string current) {
         for(int len = 1; len <= 3; len++) {
             if(index + len > s.size())
                 break;
+
             string part = s.substr(index, len);
             if(len > 1 && part[0] == '0')
                 continue;
@@ -4941,6 +4942,7 @@ void solve(string &s, int index, int parts, string current) {
                 newCurrent = part;
             else
                 newCurrent = current + "." + part;
+            
             solve(s, index + len, parts + 1, newCurrent);
         }
 }
@@ -4952,7 +4954,8 @@ vector<string> restoreIpAddresses(string s) {
         return ans;
 }
 int main(){
-        string s = "25525511135";
+        // string s = "25525511135";
+        string s = "101023";
         vector<string>res = restoreIpAddresses(s);
         for(auto k:res){
                 cout<<k<<" ";
