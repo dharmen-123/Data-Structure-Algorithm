@@ -4962,3 +4962,42 @@
 //         }
 // return 0 ;
 // }
+
+        /* // Q.319. Bulb Switcher  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+int bulbSwitch(int n) {
+       if(n<=1){
+         return n;
+       } 
+       vector<bool>bulb(n,1);
+       int j=2;
+       while(n>=j){
+         for(int i=1;i<=bulb.size();i++){
+              if(i%j==0){
+                 if(bulb[i-1]==0){
+                      bulb[i-1]=1;  
+                }
+                else{
+                      bulb[i-1]=0;  
+                 }
+              }  
+         } 
+         j++;
+       }
+       int count=0;
+       for(int k:bulb){
+            if(k==1){
+                count++;
+            }            
+       }
+       return count;
+}
+int main(){
+        int n = 3;
+        cout<<bulbSwitch(n);
+
+return 0 ;
+}
