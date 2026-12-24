@@ -4996,7 +4996,7 @@ int bulbSwitch(int n) {
        return count;
 }
 int main(){
-        int n = 3;
+        int n =5;
         cout<<bulbSwitch(n);
 
 return 0 ;
