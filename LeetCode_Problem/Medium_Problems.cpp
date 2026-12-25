@@ -4965,15 +4965,15 @@
 
         /* // Q.319. Bulb Switcher  // */
 
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-int bulbSwitch(int n) {
-       return (int)sqrt(n);
-}
-int main(){
-        int n =99999;
-        cout<<bulbSwitch(n);
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// int bulbSwitch(int n) {
+//        return (int)sqrt(n);
+// }
+// int main(){
+//         int n =99999;
+//         cout<<bulbSwitch(n);
 
-return 0 ;
-}
+// return 0 ;
+// }
