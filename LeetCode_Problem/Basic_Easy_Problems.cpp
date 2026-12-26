@@ -4971,3 +4971,21 @@
 
 // return 0 ;
 // }
+
+        /* // Q.3842. Toggle Light Bulbs  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+vector<int> toggleLightBulbs(vector<int>& bulbs) {
+        
+}
+int main(){
+        vector<int>bulbs = {10,30,20,10};
+        vector<int>ans=toggleLightBulbs(bulbs);
+        for(auto k:ans){
+               cout<<k<<" "; 
+        }
+
+return 0 ;
+}
