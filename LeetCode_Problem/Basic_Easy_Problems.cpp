@@ -4992,7 +4992,8 @@ vector<int> toggleLightBulbs(vector<int>& bulbs) {
         return ans; 
 }
 int main(){
-        vector<int>bulbs = {10,30,20,10};
+        // vector<int>bulbs = {10,30,20,10};
+        vector<int>bulbs = {100,100};
         vector<int>ans=toggleLightBulbs(bulbs);
         for(auto k:ans){
                cout<<k<<" "; 
