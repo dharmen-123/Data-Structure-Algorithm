@@ -4978,22 +4978,21 @@
 #include<bits/stdc++.h>
 using namespace std;
 vector<int> toggleLightBulbs(vector<int>& bulbs) {
-       vector<bool>light(100,0);
+        vector<bool>light(100,0);
         for(int i=0;i<bulbs.size();i++){
                light[bulbs[i]-1]=!light[bulbs[i]-1]; 
         }
-        vector<int>ans;
-        for(auto k:bulbs){
-              if(light[k-1]==1){
-                 ans.push_back(k);
-              }  
+        vector<int> ans;
+        for(int i = 0; i < 100; i++) {
+            if(light[i]) {
+                ans.push_back(i + 1);
+            }
         }
-        sort(ans.begin(),ans.end());
-        return ans; 
+        return ans;
 }
 int main(){
-        // vector<int>bulbs = {10,30,20,10};
-        vector<int>bulbs = {100,100};
+        vector<int>bulbs = {10,30,20,10};
+        // vector<int>bulbs = {100,100};
         vector<int>ans=toggleLightBulbs(bulbs);
         for(auto k:ans){
                cout<<k<<" "; 
