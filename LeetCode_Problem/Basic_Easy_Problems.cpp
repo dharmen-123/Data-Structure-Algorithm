@@ -4978,7 +4978,18 @@
 #include<bits/stdc++.h>
 using namespace std;
 vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        
+       vector<bool>light(100,0);
+        for(int i=0;i<bulbs.size();i++){
+               light[bulbs[i]-1]=!light[bulbs[i]-1]; 
+        }
+        vector<int>ans;
+        for(auto k:bulbs){
+              if(light[k-1]==1){
+                 ans.push_back(k);
+              }  
+        }
+        sort(ans.begin(),ans.end());
+        return ans; 
 }
 int main(){
         vector<int>bulbs = {10,30,20,10};
