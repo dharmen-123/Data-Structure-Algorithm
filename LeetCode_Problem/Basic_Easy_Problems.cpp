@@ -5000,3 +5000,17 @@
 
 // return 0 ;
 // }
+
+        /* // Q.3894. Traffic Signal Color // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+string trafficSignal(int timer) {
+        
+}
+int main(){
+        int timer=60;
+        cout<<trafficSignal(timer);
+return 0 ;
+}
