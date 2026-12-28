@@ -5041,7 +5041,8 @@ int minLights(vector<int>& lights) {
         return ans; 
 }
 int main(){
-        vector<int> lights = {0, 0, 0, 0};
+        // vector<int> lights = {0, 0, 0, 0};
+        vector<int> lights = {0, 0, 0, 2, 0};
         cout<<minLights(lights);
 
 return 0 ;
