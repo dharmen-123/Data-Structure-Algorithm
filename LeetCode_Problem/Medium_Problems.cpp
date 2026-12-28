@@ -5003,3 +5003,18 @@
         
 // return 0 ;
 // }
+
+        /* // Q.3964. Minimum Lights to Illuminate a Road  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+int minLights(vector<int>& lights) {
+        
+}
+int main(){
+        vector<int> lights = {0, 0, 0, 0};
+        cout<<minLights(lights);
+        
+return 0 ;
+}
