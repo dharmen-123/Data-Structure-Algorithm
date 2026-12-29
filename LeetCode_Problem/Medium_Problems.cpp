@@ -5047,3 +5047,36 @@
 
 // return 0 ;
 // }
+
+        /* // Q.80. Remove Duplicates from Sorted Array II  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+int removeDuplicates(vector<int>& nums) {
+      int n=nums.size();
+      int index=1;
+      int count=1;
+      for(int i=1;i<n;i++){
+         if(nums[i]==nums[i-1]){
+              count++;  
+         }
+         else{
+             count=1;   
+         }
+         if(count>2){
+             count=0;
+             index++;
+         }
+         else{
+              nums[index++]=nums[i];  
+         }
+        }  
+    return index-1;
+}
+int main(){
+        vector<int> nums = {1, 1, 1, 2, 2, 3};
+        cout<<removeDuplicates(nums);
+
+return 0 ;
+}
