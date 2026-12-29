@@ -5006,44 +5006,44 @@
 
         /* // Q.3964. Minimum Lights to Illuminate a Road  // */
 
-#include<iostream>
-#include<bits/stdc++.h>
-using namespace std;
-int minLights(vector<int>& lights) {
-        int n = lights.size();
-        vector<int> diff(n + 1, 0);
-        for(int i = 0; i < n; i++) {
-            if(lights[i] > 0) {
-                int l = max(0, i - lights[i]);
-                int r = min(n - 1, i + lights[i]);
-                diff[l]++;
-                diff[r + 1]--;
-            }
-        }
-        vector<int> visible(n, 0);
-        int active = 0;
-        for(int i = 0; i < n; i++) {
-            active += diff[i];
-            if(active > 0)
-                visible[i] = 1;
-        }
-        int ans = 0;
-        for(int i = 0; i < n; ) {
-            if(visible[i]) {
-                i++;
-            }
-            else {
-                int j = min(i + 1, n - 1);
-                ans++;
-                i = j + 2;
-            }
-        }
-        return ans; 
-}
-int main(){
-        // vector<int> lights = {0, 0, 0, 0};
-        vector<int> lights = {0, 0, 0, 2, 0};
-        cout<<minLights(lights);
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+// int minLights(vector<int>& lights) {
+//         int n = lights.size();
+//         vector<int> diff(n + 1, 0);
+//         for(int i = 0; i < n; i++) {
+//             if(lights[i] > 0) {
+//                 int l = max(0, i - lights[i]);
+//                 int r = min(n - 1, i + lights[i]);
+//                 diff[l]++;
+//                 diff[r + 1]--;
+//             }
+//         }
+//         vector<int> visible(n, 0);
+//         int active = 0;
+//         for(int i = 0; i < n; i++) {
+//             active += diff[i];
+//             if(active > 0)
+//                 visible[i] = 1;
+//         }
+//         int ans = 0;
+//         for(int i = 0; i < n; ) {
+//             if(visible[i]) {
+//                 i++;
+//             }
+//             else {
+//                 int j = min(i + 1, n - 1);
+//                 ans++;
+//                 i = j + 2;
+//             }
+//         }
+//         return ans; 
+// }
+// int main(){
+//         // vector<int> lights = {0, 0, 0, 0};
+//         vector<int> lights = {0, 0, 0, 2, 0};
+//         cout<<minLights(lights);
 
-return 0 ;
-}
+// return 0 ;
+// }
