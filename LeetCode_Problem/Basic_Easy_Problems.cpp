@@ -5046,8 +5046,10 @@ string kthDistinct(vector<string>& arr, int k) {
         return "";
 }
 int main(){
-        vector<string> arr = {"d", "b", "c", "b", "c", "a"};
-        int k = 2;
+        // vector<string> arr = {"d", "b", "c", "b", "c", "a"};
+        // int k = 2;
+        vector<string> arr = {"a", "b", "a"};
+        int k = 3;
         cout<<kthDistinct(arr,k);
 
 return 0 ;
