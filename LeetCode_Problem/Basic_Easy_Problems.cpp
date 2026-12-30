@@ -5023,3 +5023,32 @@
 //         cout<<trafficSignal(timer);
 // return 0 ;
 // }
+
+        /* // Q.2053. Kth Distinct String in an Array  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+string kthDistinct(vector<string>& arr, int k) {
+        unordered_map<string,int>freq;
+        for(auto k:arr){
+             freq[k]++;   
+        }
+        int count=0;
+        for(int i=0;i<arr.size();i++){
+             if(freq[arr[i]]==1){
+                count++;
+             }
+             if(count==k){
+                return arr[i];
+             }   
+        }
+        return "";
+}
+int main(){
+        vector<string> arr = {"d", "b", "c", "b", "c", "a"};
+        int k = 2;
+        cout<<kthDistinct(arr,k);
+
+return 0 ;
+}
