@@ -5054,3 +5054,18 @@
 
 // return 0 ;
 // }
+
+        /* // Q.1791. Find Center of Star Graph  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+int findCenter(vector<vector<int>>& edges) {
+        
+}
+int main(){
+        vector<vector<int>> edges = {{1, 2}, {2, 3}, {4, 2}};
+        cout<<findCenter(edges);
+
+return 0 ;
+}
