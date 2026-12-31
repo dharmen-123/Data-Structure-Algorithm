@@ -5069,7 +5069,8 @@ int findCenter(vector<vector<int>>& edges) {
         return b;
 }
 int main(){
-        vector<vector<int>> edges = {{1, 2}, {2, 3}, {4, 2}};
+        // vector<vector<int>> edges = {{1, 2}, {2, 3}, {4, 2}};
+        vector<vector<int>> edges = {{1, 2}, {5, 1}, {1, 3}, {1, 4}};
         cout<<findCenter(edges);
 
 return 0 ;
