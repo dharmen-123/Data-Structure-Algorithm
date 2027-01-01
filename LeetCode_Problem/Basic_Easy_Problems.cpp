@@ -5075,3 +5075,19 @@
 
 // return 0 ;
 // }
+
+        /* // Q.278. First Bad Version  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+int firstBadVersion(int n) {
+      
+}
+int main(){
+        int n = 5;
+        int bad = 4;
+        cout<<firstBadVersion(n);
+        
+return 0 ;
+}
