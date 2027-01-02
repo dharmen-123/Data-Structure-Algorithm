@@ -5105,3 +5105,18 @@
 
 // return 0 ;
 // }
+
+        /* // Q.1796. Second Largest Digit in a String  // */
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+int secondHighest(string s) {
+        
+}
+int main(){
+        string s = "dfa12321afd";
+        cout<<secondHighest(s);
+
+return 0 ;
+}
