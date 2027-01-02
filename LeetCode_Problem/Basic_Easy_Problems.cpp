@@ -5129,7 +5129,8 @@ int secondHighest(string s) {
         return second; 
 }
 int main(){
-        string s = "dfa12321afd";
+        // string s = "dfa12321afd";
+        string s = "abc1111";
         cout<<secondHighest(s);
 
 return 0 ;
